@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter Wrapped 2026 | @9202jx</title>
+    <link rel="icon" type="image/jpeg" href="../pfp.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        :root {
+            --bg-color: #000000;
+            --card-bg: #0a0a0a;
+            --card-inner: #111111;
+            --border-color: #222222;
+            --border-hover: #3f3f46;
+            --text-main: #ededed;
+            --text-muted: #888888;
+            --x-blue: #1d9bf0;
+            --x-sky: #38bdf8;
+            --jkt-pink: #D82368;
+            --jkt-yellow: #FFFCAF;
+            --jkt-red: #E20514;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            min-height: 100vh;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+            background-size: 24px 24px;
+            padding: 32px 16px 64px;
+        }
+
+        .container {
+            max-width: 1080px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 600;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: border-color 0.15s ease, transform 0.15s ease;
+        }
+
+        .back-link:hover {
+            border-color: var(--border-hover);
+            transform: translateY(-1px);
+        }
+
+        .handle-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--x-sky);
+            background: rgba(29, 155, 240, 0.1);
+            border: 1px solid rgba(29, 155, 240, 0.3);
+            padding: 6px 14px;
+            border-radius: 999px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 24px;
+            transition: border-color 0.15s ease;
+        }
+
+        .card:hover {
+            border-color: var(--border-hover);
+        }
+
+        /* Hero Banner */
+        .hero-card {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            background: linear-gradient(135deg, rgba(29, 155, 240, 0.12), rgba(10, 10, 10, 1) 60%);
+            border-color: rgba(29, 155, 240, 0.25);
+        }
+
+        .hero-kicker {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--x-sky);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(2rem, 4.5vw, 3.2rem);
+            font-weight: 900;
+            line-height: 1.05;
+            letter-spacing: -1px;
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+
+        .hero-title span {
+            color: var(--x-sky);
+        }
+
+        .roast-box {
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid var(--jkt-pink);
+            padding: 14px 16px;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.95rem;
+            color: #d4d4d8;
+        }
+
+        .roast-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--jkt-pink);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .mini-stat {
+            background: var(--card-inner);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 6px;
+        }
+
+        .mini-stat-label {
+            font-size: 0.72rem;
+            font-family: 'JetBrains Mono', monospace;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            letter-spacing: 0.6px;
+        }
+
+        .mini-stat-value {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.1;
+        }
+
+        .mini-stat-note {
+            font-size: 0.78rem;
+            color: #a1a1aa;
+            line-height: 1.4;
+        }
+
+        /* Bento Grid */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .sec-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .sec-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sec-title i {
+            color: var(--x-sky);
+        }
+
+        .sec-tag {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+        }
+
+        .comment-note {
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px dashed var(--border-color);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* Idol Highlight Card */
+        .idol-card {
+            background: linear-gradient(135deg, rgba(216, 35, 104, 0.14), rgba(10, 10, 10, 1) 65%);
+            border-color: rgba(216, 35, 104, 0.3);
+        }
+
+        .idol-card .sec-title i {
+            color: var(--jkt-pink);
+        }
+
+        .idol-profile {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 14px;
+        }
+
+        .idol-avatar {
+            width: 68px;
+            height: 68px;
+            border-radius: 8px;
+            object-fit: cover;
+            border: 2px solid var(--jkt-pink);
+            flex-shrink: 0;
+        }
+
+        .idol-name {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.2;
+        }
+
+        .idol-mentions {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--jkt-yellow);
+            margin-top: 4px;
+        }
+
+        /* Red Flag & Persona */
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .pill {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            background: var(--card-inner);
+            color: var(--text-main);
+        }
+
+        .pill.danger {
+            color: #f87171;
+            border-color: rgba(248, 113, 113, 0.35);
+            background: rgba(248, 113, 113, 0.08);
+        }
+
+        .pill.blue {
+            color: var(--x-sky);
+            border-color: rgba(56, 189, 248, 0.35);
+            background: rgba(56, 189, 248, 0.08);
+        }
+
+        .pill.pink {
+            color: #f472b6;
+            border-color: rgba(244, 114, 182, 0.35);
+            background: rgba(244, 114, 182, 0.08);
+        }
+
+        .reason-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .reason-item {
+            background: var(--card-inner);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 12px;
+            font-size: 0.85rem;
+            color: #d4d4d8;
+        }
+
+        .reason-item strong {
+            color: #ffffff;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 4px;
+            color: var(--x-sky);
+        }
+
+        /* Hourly Chart */
+        .chart-wrap {
+            display: flex;
+            align-items: flex-end;
+            gap: 4px;
+            height: 150px;
+            padding: 16px 8px 6px;
+            background: var(--card-inner);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .bar-col {
+            flex: 1;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 4px;
+            position: relative;
+        }
+
+        .bar-fill {
+            width: 100%;
+            background: rgba(29, 155, 240, 0.35);
+            border-top: 2px solid var(--x-sky);
+            border-radius: 3px 3px 0 0;
+            transition: background 0.15s ease;
+            min-height: 2px;
+        }
+
+        .bar-col.peak .bar-fill {
+            background: rgba(216, 35, 104, 0.65);
+            border-top-color: #f472b6;
+        }
+
+        .bar-col:hover .bar-fill {
+            background: var(--x-blue);
+        }
+
+        .bar-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.6rem;
+            color: var(--text-muted);
+        }
+
+        .bar-tooltip {
+            position: absolute;
+            top: -8px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.65rem;
+            color: #ffffff;
+            background: #000000;
+            border: 1px solid var(--border-hover);
+            padding: 2px 5px;
+            border-radius: 4px;
+            opacity: 0;
+            pointer-events: none;
+            white-space: nowrap;
+            z-index: 5;
+        }
+
+        .bar-col:hover .bar-tooltip {
+            opacity: 1;
+        }
+
+        /* Top Posts */
+        .posts-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .post-item {
+            display: block;
+            text-decoration: none;
+            background: var(--card-inner);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 16px;
+            color: inherit;
+            transition: border-color 0.15s ease, transform 0.15s ease;
+        }
+
+        .post-item:hover {
+            border-color: var(--x-blue);
+            transform: translateY(-2px);
+        }
+
+        .post-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            color: var(--text-muted);
+        }
+
+        .post-rank {
+            color: var(--x-sky);
+            font-weight: 700;
+        }
+
+        .post-text {
+            font-size: 0.92rem;
+            color: #f4f4f5;
+            margin-bottom: 12px;
+            line-height: 1.5;
+            word-break: break-word;
+        }
+
+        .post-metrics {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+
+        .post-metrics span {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .metric-like { color: #f472b6; }
+        .metric-rt { color: #34d399; }
+
+        /* People & Words */
+        .list-rows {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .list-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 12px;
+            background: var(--card-inner);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-size: 0.88rem;
+        }
+
+        .list-row-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .list-idx {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            color: var(--x-sky);
+            width: 20px;
+        }
+
+        .list-count {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        .word-bar-row {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            padding: 10px 12px;
+            background: var(--card-inner);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+        }
+
+        .word-bar-head {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .word-track {
+            width: 100%;
+            height: 5px;
+            background: #222222;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .word-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--x-blue), var(--jkt-pink));
+            border-radius: 999px;
+        }
+
+        /* First Day Posts */
+        .first-day-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 8px;
+        }
+
+        .first-post-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 10px 12px;
+            background: var(--card-inner);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            color: #e4e4e7;
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: border-color 0.15s ease;
+        }
+
+        .first-post-link:hover {
+            border-color: var(--x-sky);
+        }
+
+        .soulmate-box {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            background: var(--card-inner);
+            border: 1px solid rgba(216, 35, 104, 0.35);
+            padding: 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: inherit;
+            transition: border-color 0.15s ease;
+        }
+
+        .soulmate-box:hover {
+            border-color: var(--jkt-pink);
+        }
+
+        .signature-quote {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: var(--jkt-yellow);
+            background: var(--card-inner);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 18px;
+            text-align: center;
+        }
+
+        @media (min-width: 820px) {
+            .hero-card {
+                grid-template-columns: 1.2fr 1fr;
+                align-items: center;
+            }
+            .bento-grid {
+                grid-template-columns: repeat(12, 1fr);
+            }
+            .col-span-12 { grid-column: span 12; }
+            .col-span-7 { grid-column: span 7; }
+            .col-span-5 { grid-column: span 5; }
+            .col-span-6 { grid-column: span 6; }
+            .col-span-4 { grid-column: span 4; }
+            .first-day-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 540px) {
+            .bar-label { font-size: 0.5rem; }
+            .card { padding: 18px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="topbar">
+            <a href="../index.html" class="back-link">
+                <i class="ph ph-arrow-left"></i> Back to Bio
+            </a>
+            <a href="https://x.com/9202jx" target="_blank" rel="noopener noreferrer" class="handle-pill" style="text-decoration: none;">
+                <i class="ph-fill ph-x-logo"></i> @9202jx • 2026 Wrapped
+            </a>
+        </div>
+
+        <!-- Hero Card -->
+        <section class="card hero-card">
+            <div>
+                <div class="hero-kicker">
+                    <i class="ph ph-sparkle"></i> tuiter-wrapped-v1 • ID
+                </div>
+                <h1 class="hero-title">Twitter Wrapped <span>2026</span></h1>
+                <div class="roast-box">
+                    <div class="roast-label">TL Verdict / Roast</div>
+                    <div id="roast-text"></div>
+                </div>
+            </div>
+            <div class="hero-stats" id="hero-stats"></div>
+        </section>
+
+        <!-- Main Bento Grid -->
+        <div class="bento-grid">
+
+            <!-- Top Posts (Left 7 cols) -->
+            <section class="card col-span-7">
+                <div class="sec-header">
+                    <h2 class="sec-title"><i class="ph ph-fire"></i> Top Posts 2026</h2>
+                    <span class="sec-tag" id="posts-reviewed-tag">120 posts reviewed</span>
+                </div>
+                <div class="posts-list" id="top-posts-list"></div>
+                <div class="comment-note" id="top-post-comment"></div>
+            </section>
+
+            <!-- Right Stack (5 cols): Idol + Persona/Red Flag + Soulmate -->
+            <div class="col-span-5" style="display: flex; flex-direction: column; gap: 20px;">
+                <!-- Idol Card -->
+                <section class="card idol-card">
+                    <div class="sec-header">
+                        <h2 class="sec-title"><i class="ph ph-heart"></i> Top Idol</h2>
+                        <span class="sec-tag" style="color: var(--jkt-yellow); border-color: rgba(255,252,175,0.3);">IDOL OBSESSION</span>
+                    </div>
+                    <div class="idol-profile">
+                        <img src="https://media1.tenor.com/m/oZqeCmocBdUAAAAd/lanajkt48-aurhel.gif" alt="Aurhel Alana" class="idol-avatar">
+                        <div>
+                            <div class="idol-name" id="idol-name"></div>
+                            <div class="idol-mentions" id="idol-mentions"></div>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.88rem; color: #d4d4d8;" id="idol-reason"></p>
+                </section>
+
+                <!-- Persona & Red Flag -->
+                <section class="card">
+                    <div class="sec-header">
+                        <h2 class="sec-title"><i class="ph ph-warning-circle"></i> Red Flag & Persona</h2>
+                        <span class="sec-tag" id="internet-age-tag"></span>
+                    </div>
+                    <div class="badge-row" id="persona-badges"></div>
+                    <div class="reason-list" id="persona-reasons"></div>
+                </section>
+
+                <!-- Soulmate -->
+                <section class="card">
+                    <div class="sec-header">
+                        <h2 class="sec-title"><i class="ph ph-users-three"></i> X Soulmate</h2>
+                        <span class="sec-tag">MATCH</span>
+                    </div>
+                    <a id="soulmate-link" target="_blank" rel="noopener noreferrer" class="soulmate-box">
+                        <div>
+                            <div style="font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.15rem; color: #ffffff;" id="soulmate-handle"></div>
+                            <div style="font-size: 0.84rem; color: #a1a1aa; margin-top: 4px;" id="soulmate-reason"></div>
+                        </div>
+                        <i class="ph ph-arrow-up-right" style="color: var(--jkt-pink); font-size: 1.25rem; flex-shrink: 0;"></i>
+                    </a>
+                </section>
+            </div>
+
+            <!-- Hourly Activity Chart (Full 12 cols) -->
+            <section class="card col-span-12">
+                <div class="sec-header">
+                    <h2 class="sec-title"><i class="ph ph-clock"></i> Posts by Hour (00:00 – 23:00)</h2>
+                    <span class="sec-tag">Peak: 09:00 – 11:00</span>
+                </div>
+                <div class="chart-wrap" id="hours-chart"></div>
+                <div class="comment-note" id="hours-comment"></div>
+            </section>
+
+            <!-- Top People & Top Fan (6 cols) -->
+            <section class="card col-span-6">
+                <div class="sec-header">
+                    <h2 class="sec-title"><i class="ph ph-at"></i> Top Mentions & Replies</h2>
+                    <span class="sec-tag" id="top-fan-tag"></span>
+                </div>
+                <div class="list-rows" id="top-people-list"></div>
+                <div class="comment-note" id="top-people-comment"></div>
+            </section>
+
+            <!-- Top Words (6 cols) -->
+            <section class="card col-span-6">
+                <div class="sec-header">
+                    <h2 class="sec-title"><i class="ph ph-chat-teardrop-text"></i> Most Used Words</h2>
+                    <span class="sec-tag">TOP 5</span>
+                </div>
+                <div class="list-rows" id="top-words-list"></div>
+                <div class="comment-note" id="top-words-comment"></div>
+            </section>
+
+            <!-- Themes & Interests (6 cols) -->
+            <section class="card col-span-6">
+                <div class="sec-header">
+                    <h2 class="sec-title"><i class="ph ph-hash"></i> Themes & Interests</h2>
+                </div>
+                <div style="margin-bottom: 12px;">
+                    <div class="mini-stat-label" style="margin-bottom: 6px;">Main Themes</div>
+                    <div class="badge-row" id="themes-list"></div>
+                </div>
+                <div>
+                    <div class="mini-stat-label" style="margin-bottom: 6px;">Interests</div>
+                    <div class="badge-row" id="interests-list"></div>
+                </div>
+                <div class="comment-note" id="themes-comment"></div>
+            </section>
+
+            <!-- Signature Phrase (6 cols) -->
+            <section class="card col-span-6" style="display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <div class="sec-header">
+                        <h2 class="sec-title"><i class="ph ph-quotes"></i> Signature Phrase</h2>
+                        <span class="sec-tag" id="phrase-count-tag"></span>
+                    </div>
+                    <div class="signature-quote" id="signature-phrase"></div>
+                </div>
+                <div class="comment-note" id="phrase-comment"></div>
+            </section>
+
+            <!-- First Day Posts (12 cols) -->
+            <section class="card col-span-12">
+                <div class="sec-header">
+                    <h2 class="sec-title"><i class="ph ph-calendar-check"></i> First Day of 2026</h2>
+                    <span class="sec-tag">DAY 1 LOG</span>
+                </div>
+                <div class="first-day-grid" id="first-day-list"></div>
+                <div class="comment-note" id="first-post-comment"></div>
+            </section>
+
+        </div>
+    </div>
+
+    <script>
+        const wrappedData = {
+            "app": "tuiter-wrapped-v1",
+            "handle": "9202jx",
+            "year": 2026,
+            "posts_reviewed": "120",
+            "top_posts": [
+                {
+                    "text": "ga inget ya bang sering marahin yg bersangkutan di tl ampe ngetag anaknya? coba intropeksi diri dulu deh dari segi tweet tweet lu sebelumnya ke anaknya gimana, meski banyak yg lu apus apus, karena ga mungkin kalo gada sebab",
+                    "likes": "1380",
+                    "reposts": "223",
+                    "date": "2026-07-18",
+                    "url": "https://x.com/9202jx/status/2078457751156691302"
+                },
+                {
+                    "text": "org org kok bisa ngasi foto oshi sendiri ke ai? 😐",
+                    "likes": "782",
+                    "reposts": "82",
+                    "date": "2026-10-01",
+                    "url": "https://x.com/9202jx/status/2105616010355327469"
+                },
+                {
+                    "text": "🩷",
+                    "likes": "717",
+                    "reposts": "66",
+                    "date": "2026-04-25",
+                    "url": "https://x.com/9202jx/status/2048001563881603248"
+                },
+                {
+                    "text": "akwaokwaokakakakakaka sial",
+                    "likes": "398",
+                    "reposts": "17",
+                    "date": "2026-04-04",
+                    "url": "https://x.com/9202jx/status/2040355618259861646"
+                },
+                {
+                    "text": "Kok ada fans dengan bangganya nyamperin member ampe didokumentasiin, serem amat🥲",
+                    "likes": "308",
+                    "reposts": "37",
+                    "date": "2026-03-01",
+                    "url": "https://x.com/9202jx/status/2028065083335799052"
+                }
+            ],
+            "top_post_comment": "Kamu roas orang yang marah-marah di TL sampe ngetag anaknya, 1380 like langsung, intropeksi di-tag gitu anjir wkwk.",
+            "first_day_posts": [
+                {
+                    "text": "night, masi kerja",
+                    "url": "https://x.com/9202jx/status/2007143245047022023"
+                },
+                {
+                    "text": "pm ajah kalo maw",
+                    "url": "https://x.com/9202jx/status/2007135920471089486"
+                },
+                {
+                    "text": "@airrenzz",
+                    "url": "https://x.com/9202jx/status/2007133894886429095"
+                },
+                {
+                    "text": "@.CErine_JKT48",
+                    "url": "https://x.com/9202jx/status/2007133345067721178"
+                }
+            ],
+            "first_post_comment": "Tahun dibuka pake 'night, masi kerja' sama tag member JKT, santuy banget dari awal wkwk.",
+            "followers": "1154",
+            "followers_comment": "1154 followers, pas buat ngatur project Lana sama roas fans aneh di TL.",
+            "posts_by_hour": "2,1,0,3,4,2,5,8,12,15,10,7,9,11,8,6,4,5,7,9,6,3,2,1",
+            "hours_comment": "Paling rame jam 9-11 pagi, kamu post pas lagi nunggu oshi update biar ga mager.",
+            "top_people": [
+                { "handle": "@AdjieAuthor", "count": "10" },
+                { "handle": "@misnabb", "count": "10" },
+                { "handle": "@cathaurhel", "count": "5" }
+            ],
+            "top_people_comment": "Sama @AdjieAuthor kamu balas mulu soal project Lana, kayak partner gaskeun abadi.",
+            "top_fan": { "handle": "@AdjieAuthor", "count": "10" },
+            "top_fan_comment": "@AdjieAuthor selalu nempel di mention kamu soal Lana, fan sejati yang ga mager.",
+            "top_words": [
+                { "word": "Lana", "count": "10" },
+                { "word": "oshi", "count": "8" },
+                { "word": "member", "count": "7" },
+                { "word": "follow", "count": "5" },
+                { "word": "project", "count": "4" }
+            ],
+            "top_words_comment": "Lana sama oshi terus, kamunya emang full mode wota tanpa filter.",
+            "red_flag": "obsession",
+            "red_flag_comment": "Obsesi Lana sampe bikin project videotron, semua TL kamu isinya oshi doang anjir.",
+            "themes": [
+                "JKT48 dan oshi Lana",
+                "project ulang tahun member",
+                "roas fans aneh"
+            ],
+            "interests": ["kpop", "memes", "love"],
+            "themes_comment": "Setahun full JKT48 Lana, project, sama nyinyir fans, receh tapi konsisten.",
+            "signature_phrase": "follow duluan",
+            "phrase_count": "3",
+            "phrase_comment": "Kamu bilang 'follow duluan' pas mau FB, classic wota move biar cepet akrab.",
+            "internet_age": {
+                "years": "22",
+                "reason": "Bahasa 'anjir' 'sial' 'gaskeun' campur project oshi, gen Z wota murni."
+            },
+            "idol": {
+                "name": "Aurhel Alana (Lana)",
+                "mentions": "10",
+                "reason": "Kamu bikin project videotron ulang tahun Lana, mention mulu, fan level 'antrian Lana manapun' gitu."
+            },
+            "soulmate": {
+                "handle": "@MngFerry",
+                "url": "https://x.com/MngFerry/status/2086747747131277773",
+                "reason": "Sama-sama nanya oshi JKT48 ke Grok, selera wota pure."
+            },
+            "type": "replier",
+            "status": "fan",
+            "status_reason": "Kamu lebih sering balas soal Lana daripada post sendiri, kayak di project September itu.",
+            "place": "stands",
+            "place_reason": "Kamu punya opini soal fans yang nyamperin member, post Maret itu langsung roas keras.",
+            "roast": "Tahun kamu isinya Lana, project, sama roas orang yang kasih foto oshi ke AI, wota level dewa tapi TL penuh drama.",
+            "country": "ID",
+            "team": null,
+            "team_mentions": null
+        };
+
+        // Hero
+        document.getElementById('roast-text').textContent = wrappedData.roast;
+        document.getElementById('posts-reviewed-tag').textContent = `${wrappedData.posts_reviewed} posts reviewed`;
+
+        const heroStats = [
+            { label: 'Followers', value: Number(wrappedData.followers).toLocaleString('id-ID'), note: wrappedData.followers_comment },
+            { label: 'Posts Reviewed', value: wrappedData.posts_reviewed, note: `Mode: ${wrappedData.type.toUpperCase()} (${wrappedData.status})` },
+            { label: 'Internet Age', value: `${wrappedData.internet_age.years} th`, note: wrappedData.internet_age.reason },
+            { label: 'Top Fan', value: wrappedData.top_fan.handle, note: wrappedData.top_fan_comment }
+        ];
+        document.getElementById('hero-stats').innerHTML = heroStats.map(s => `
+            <div class="mini-stat">
+                <div>
+                    <div class="mini-stat-label">${s.label}</div>
+                    <div class="mini-stat-value">${s.value}</div>
+                </div>
+                <div class="mini-stat-note">${s.note}</div>
+            </div>
+        `).join('');
+
+        // Top Posts
+        document.getElementById('top-posts-list').innerHTML = wrappedData.top_posts.map((p, i) => `
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="post-item">
+                <div class="post-top">
+                    <span class="post-rank">#${i + 1} TOP POST</span>
+                    <span>${p.date}</span>
+                </div>
+                <div class="post-text">${p.text}</div>
+                <div class="post-metrics">
+                    <span class="metric-like"><i class="ph-fill ph-heart"></i> ${p.likes}</span>
+                    <span class="metric-rt"><i class="ph ph-repeat"></i> ${p.reposts}</span>
+                    <span style="margin-left: auto;">Open on X <i class="ph ph-arrow-up-right"></i></span>
+                </div>
+            </a>
+        `).join('');
+        document.getElementById('top-post-comment').textContent = wrappedData.top_post_comment;
+
+        // Idol
+        document.getElementById('idol-name').textContent = wrappedData.idol.name;
+        document.getElementById('idol-mentions').textContent = `${wrappedData.idol.mentions}x mentions tracked`;
+        document.getElementById('idol-reason').textContent = wrappedData.idol.reason;
+
+        // Persona & Red Flag
+        document.getElementById('internet-age-tag').textContent = `Age: ${wrappedData.internet_age.years}`;
+        document.getElementById('persona-badges').innerHTML = `
+            <span class="pill danger">Red Flag: ${wrappedData.red_flag}</span>
+            <span class="pill blue">Type: ${wrappedData.type}</span>
+            <span class="pill pink">Status: ${wrappedData.status}</span>
+            <span class="pill">Place: ${wrappedData.place}</span>
+        `;
+        document.getElementById('persona-reasons').innerHTML = `
+            <div class="reason-item"><strong>Red Flag (${wrappedData.red_flag})</strong>${wrappedData.red_flag_comment}</div>
+            <div class="reason-item"><strong>Role (${wrappedData.status})</strong>${wrappedData.status_reason}</div>
+            <div class="reason-item"><strong>Stance (${wrappedData.place})</strong>${wrappedData.place_reason}</div>
+        `;
+
+        // Soulmate
+        document.getElementById('soulmate-link').href = wrappedData.soulmate.url;
+        document.getElementById('soulmate-handle').textContent = wrappedData.soulmate.handle;
+        document.getElementById('soulmate-reason').textContent = wrappedData.soulmate.reason;
+
+        // Hourly Chart
+        const hours = wrappedData.posts_by_hour.split(',').map(Number);
+        const maxH = Math.max(...hours, 1);
+        document.getElementById('hours-chart').innerHTML = hours.map((val, hr) => {
+            const pct = Math.max((val / maxH) * 100, 3);
+            const isPeak = hr >= 9 && hr <= 11;
+            const hrStr = String(hr).padStart(2, '0');
+            return `
+                <div class="bar-col ${isPeak ? 'peak' : ''}">
+                    <div class="bar-tooltip">${hrStr}:00 (${val} posts)</div>
+                    <div class="bar-fill" style="height: ${pct}%;"></div>
+                    <div class="bar-label">${hr % 3 === 0 ? hrStr : ''}</div>
+                </div>
+            `;
+        }).join('');
+        document.getElementById('hours-comment').textContent = wrappedData.hours_comment;
+
+        // Top People
+        document.getElementById('top-fan-tag').textContent = `Top Fan: ${wrappedData.top_fan.handle}`;
+        document.getElementById('top-people-list').innerHTML = wrappedData.top_people.map((person, i) => `
+            <div class="list-row">
+                <div class="list-row-left">
+                    <span class="list-idx">#${i + 1}</span>
+                    <a href="https://x.com/${person.handle.replace('@', '')}" target="_blank" rel="noopener noreferrer" style="color: #fff; text-decoration: none;">${person.handle}</a>
+                </div>
+                <span class="list-count">${person.count} interactions</span>
+            </div>
+        `).join('');
+        document.getElementById('top-people-comment').textContent = wrappedData.top_people_comment;
+
+        // Top Words
+        const maxW = Math.max(...wrappedData.top_words.map(w => Number(w.count)), 1);
+        document.getElementById('top-words-list').innerHTML = wrappedData.top_words.map(w => `
+            <div class="word-bar-row">
+                <div class="word-bar-head">
+                    <span>${w.word}</span>
+                    <span style="font-family: 'JetBrains Mono', monospace; color: var(--x-sky); font-size: 0.78rem;">${w.count}x</span>
+                </div>
+                <div class="word-track">
+                    <div class="word-fill" style="width: ${(Number(w.count) / maxW) * 100}%;"></div>
+                </div>
+            </div>
+        `).join('');
+        document.getElementById('top-words-comment').textContent = wrappedData.top_words_comment;
+
+        // Themes & Interests
+        document.getElementById('themes-list').innerHTML = wrappedData.themes.map(t => `<span class="pill blue">${t}</span>`).join('');
+        document.getElementById('interests-list').innerHTML = wrappedData.interests.map(i => `<span class="pill pink">${i}</span>`).join('');
+        document.getElementById('themes-comment').textContent = wrappedData.themes_comment;
+
+        // Signature Phrase
+        document.getElementById('phrase-count-tag').textContent = `${wrappedData.phrase_count}x used`;
+        document.getElementById('signature-phrase').textContent = `"${wrappedData.signature_phrase}"`;
+        document.getElementById('phrase-comment').textContent = wrappedData.phrase_comment;
+
+        // First Day Posts
+        document.getElementById('first-day-list').innerHTML = wrappedData.first_day_posts.map(p => `
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="first-post-link">
+                <span>${p.text}</span>
+                <i class="ph ph-arrow-up-right" style="color: var(--x-sky);"></i>
+            </a>
+        `).join('');
+        document.getElementById('first-post-comment').textContent = wrappedData.first_post_comment;
+    </script>
+</body>
+</html>

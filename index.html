@@ -286,6 +286,12 @@
             border-color: rgba(226, 5, 20, 0.6) !important;
         }
 
+        .twitter-wrapped-card:hover {
+            transform: translateY(-3px) !important;
+            box-shadow: 0 10px 20px rgba(29, 155, 240, 0.12) !important;
+            border-color: rgba(29, 155, 240, 0.6) !important;
+        }
+
         /* Desktop Bento Layout */
         @media (min-width: 900px) {
             .container {
@@ -308,9 +314,10 @@
             .rules-card .rules-content { flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
             
             /* Bottom */
-            .discord-card { grid-column: 1 / 3; grid-row: 5 / 6; height: 100%; display: flex; }
+            .discord-card { grid-column: 1 / 3; grid-row: 5 / 7; height: 100%; display: flex; align-items: center; }
             .discord-card img { max-width: 100% !important; object-fit: contain; }
-            .social-card { grid-column: 3 / 5; grid-row: 5 / 6; align-self: center; padding: 35px 20px; }
+            .twitter-wrapped-card { grid-column: 3 / 5; grid-row: 5 / 6; }
+            .social-card { grid-column: 3 / 5; grid-row: 6 / 7; height: 100%; padding: 24px 20px; }
         }
     </style>
 </head>
@@ -385,6 +392,20 @@
                 <img src="https://lanyard.cnrad.dev/api/380345873139367936?theme=dark&bg=0a0a0a&animated=true&hideDiscrim=true&borderRadius=8px" alt="Discord Status" style="width: 100%; max-width: 500px; height: auto; object-fit: contain;">
             </a>
         </div>
+
+        <!-- TWITTER WRAPPED BUTTON -->
+        <a href="./twitterwrapped/index.html" class="card twitter-wrapped-card" style="display: flex; align-items: center; text-decoration: none; padding: 20px; background: linear-gradient(135deg, rgba(29, 155, 240, 0.14), rgba(10, 10, 10, 1)); border: 1px solid rgba(29, 155, 240, 0.3); cursor: pointer; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;">
+            <div class="icon-box" style="background: rgba(29, 155, 240, 0.18); color: #38bdf8; width: 48px; height: 48px; display: flex; justify-content: center; align-items: center; border-radius: 8px; font-size: 24px;">
+                <i class="ph-fill ph-x-logo"></i>
+            </div>
+            <div style="flex-grow: 1; margin-left: 20px; padding-right: 15px;">
+                <div style="font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.2rem; color: #fff;">Twitter Wrapped 2026</div>
+                <div style="font-size: 0.85rem; color: #94a3b8; font-weight: 500; font-family: 'Inter', sans-serif; line-height: 1.4; margin-top: 2px;">120 posts, Lana obsession & TL roast for @9202jx.</div>
+            </div>
+            <div style="color: #38bdf8; font-size: 0.85rem; font-weight: 700; background: rgba(29, 155, 240, 0.15); padding: 8px 16px; border-radius: 20px; display: flex; align-items: center; gap: 6px; border: 1px solid rgba(29, 155, 240, 0.3); flex-shrink: 0;">
+                OPEN <i class="ph ph-caret-right" style="font-size: 1.1rem;"></i>
+            </div>
+        </a>
 
         <!-- Social Media Card -->
         <div class="card social-card">
